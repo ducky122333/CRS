@@ -1,0 +1,10 @@
+{
+  "name": "clinical-trials-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Clinical Research Shop — static storefront + Netlify Functions for Stripe checkout and secure document delivery",
+  "dependencies": {
+    "stripe": "^17.4.0",
+    "@netlify/blobs": "^8.1.0"
+  }
+}
